@@ -54,3 +54,4 @@
 ---
 
 <p align="center"><i>Open to Full Stack opportunities and collaborations. Let's connect on LinkedIn!</i></p>
+
