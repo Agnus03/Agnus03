@@ -11,7 +11,7 @@
 
 ### 👨‍💻 About me
 
-- 💼 Software Engineer at **Transfors** (Bucaramanga, Colombia).
+- 💼 Software Engineer (Bucaramanga, Colombia).
 - 🎓 Systems Engineer from **Unidades Tecnológicas de Santander** (previously Systems Technologist).
 - 🧩 I build end-to-end web applications: REST APIs on the back end and Angular interfaces on the front end.
 - 🗄️ I work with relational databases (SQL Server, PostgreSQL, MySQL) and NoSQL (MongoDB).
